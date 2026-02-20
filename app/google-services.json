@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460992737909",
+    "project_id": "examen-ventas-libros-apellido",
+    "storage_bucket": "examen-ventas-libros-apellido.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460992737909:android:57f5c0d396141eac2d3e3c",
+        "android_client_info": {
+          "package_name": "com.teclemas.examensegundoparcial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5rW0s3iu1QzrPcyJP1S-7yKSconeoJcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Examen Ventas Libros</string>
+    <string name="hint_libro">Libro</string>
+    <string name="hint_cantidad">Cantidad</string>
+    <string name="hint_precio">Precio Unitario</string>
+    <string name="btn_registrar">Registrar Venta</string>
+    <string name="titulo_lista">Ventas Registradas</string>
+</resources>
